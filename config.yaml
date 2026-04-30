@@ -1,0 +1,8 @@
+# Daily briefing configuration
+# Fill in the values below, then deploy to Railway.
+
+delivery: email          # email | slack | both
+target_user: self        # self, or the email address of the exec you're briefing
+priority_keywords: []    # extra title keywords that signal importance, e.g. ["exec review", "offsite"]
+priority_domains: []     # high-value external domains, e.g. ["bigclient.com", "investorfirm.com"]
+nudge_enabled: true      # send a 15-minute pre-meeting nudge for TOP MEETING

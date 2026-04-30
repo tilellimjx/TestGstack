@@ -1,0 +1,81 @@
+[
+  {
+    "id": "fixture-1",
+    "summary": "All Hands",
+    "start_time": "09:00",
+    "end_time": "10:00",
+    "duration_minutes": 60,
+    "attendees": [
+      {"email": "alice@mycompany.com", "name": "Alice"},
+      {"email": "bob@mycompany.com", "name": "Bob"},
+      {"email": "carol@mycompany.com", "name": "Carol"},
+      {"email": "dave@mycompany.com", "name": "Dave"},
+      {"email": "eve@mycompany.com", "name": "Eve"},
+      {"email": "frank@mycompany.com", "name": "Frank"},
+      {"email": "grace@mycompany.com", "name": "Grace"},
+      {"email": "henry@mycompany.com", "name": "Henry"},
+      {"email": "iris@mycompany.com", "name": "Iris"},
+      {"email": "jack@mycompany.com", "name": "Jack"},
+      {"email": "kate@mycompany.com", "name": "Kate"},
+      {"email": "liam@mycompany.com", "name": "Liam"},
+      {"email": "mia@mycompany.com", "name": "Mia"},
+      {"email": "noah@mycompany.com", "name": "Noah"},
+      {"email": "olivia@mycompany.com", "name": "Olivia"},
+      {"email": "peter@mycompany.com", "name": "Peter"},
+      {"email": "quinn@mycompany.com", "name": "Quinn"},
+      {"email": "rachel@mycompany.com", "name": "Rachel"},
+      {"email": "sam@mycompany.com", "name": "Sam"},
+      {"email": "tara@mycompany.com", "name": "Tara"}
+    ],
+    "organizer_domain": "mycompany.com",
+    "description": "Weekly company all-hands. Updates from all teams."
+  },
+  {
+    "id": "fixture-2",
+    "summary": "Board review",
+    "start_time": "11:00",
+    "end_time": "12:00",
+    "duration_minutes": 60,
+    "attendees": [
+      {"email": "investor@sequoia.com", "name": "Lead Investor"}
+    ],
+    "organizer_domain": "mycompany.com",
+    "description": "Q1 board review. Retention numbers and roadmap."
+  },
+  {
+    "id": "fixture-3",
+    "summary": "Design sync",
+    "start_time": "14:00",
+    "end_time": "14:30",
+    "duration_minutes": 30,
+    "attendees": [
+      {"email": "designer@mycompany.com", "name": "Designer"}
+    ],
+    "organizer_domain": "mycompany.com",
+    "description": ""
+  },
+  {
+    "id": "fixture-4",
+    "summary": "Eng standup",
+    "start_time": "14:30",
+    "end_time": "14:45",
+    "duration_minutes": 15,
+    "attendees": [
+      {"email": "eng1@mycompany.com", "name": "Eng 1"},
+      {"email": "eng2@mycompany.com", "name": "Eng 2"},
+      {"email": "eng3@mycompany.com", "name": "Eng 3"}
+    ],
+    "organizer_domain": "mycompany.com",
+    "description": ""
+  },
+  {
+    "id": "fixture-5",
+    "summary": "Focus block",
+    "start_time": "16:00",
+    "end_time": "18:00",
+    "duration_minutes": 120,
+    "attendees": [],
+    "organizer_domain": "mycompany.com",
+    "description": "Deep work — no interruptions."
+  }
+]

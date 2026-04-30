@@ -1,0 +1,36 @@
+[build]
+builder = "NIXPACKS"
+
+[deploy]
+# nudge_runner.py is the always-on main process.
+# Railway cron runs briefing.py separately (see [[cron]] below).
+startCommand = "python -m briefing.nudge_runner"
+
+[[volumes]]
+mountPath = "/data"
+
+# ---------------------------------------------------------------------------
+# Cron schedule: adjust to your local timezone (Railway cron runs in UTC).
+#
+# Find your UTC offset at https://www.timeanddate.com/time/zone/
+# Then compute: UTC equivalent of 6:30am local time
+#
+# Examples (standard time — subtract 1 hour during DST):
+#   UTC-5  (US Eastern)  → 30 11 * * 1-5
+#   UTC-6  (US Central)  → 30 12 * * 1-5
+#   UTC-7  (US Mountain) → 30 13 * * 1-5
+#   UTC-8  (US Pacific)  → 30 14 * * 1-5
+#   UTC+0  (London GMT)  → 30 6  * * 1-5
+#   UTC+1  (Paris CET)   → 30 5  * * 1-5
+#   UTC+2  (EET)         → 30 4  * * 1-5
+#
+# Change the schedule below to match YOUR timezone:
+# ---------------------------------------------------------------------------
+
+[[cron]]
+schedule = "30 11 * * 1-5"     # 6:30am US Eastern (UTC-5) — CHANGE THIS
+command = "python -m briefing.briefing"
+
+[[cron]]
+schedule = "0 1 * * 1-5"       # 8:00pm US Eastern (UTC-5) — CHANGE THIS
+command = "python -m briefing.feedback_parser"
